@@ -1,0 +1,27 @@
+ID,University,City_State,Region,Focus_Segment,Tech and Ai,Student Scale,Placement,NAAC Score,Decision Speed,Weighted Score,Rank
+,,,,,"Presence of dedicated AI/ML, Data Science, or CSE departments, specialized labs, and published research/hackathons.",Approximate student enrollment footprint across UG/PG programs,"Publicly reported placement track record, average CTC strength, and corporate/startup recruiter density.","Public accreditation and national ranking visibility (NAAC A+/A++, NIRF Top 100)","Governance autonomy (private/deemed university structure), active innovation/incubation cells, and ease of piloting new campus tools without lengthy public-sector tender cycles.",,
+1,BITS Pilani (incl. Goa/Hyderabad),"Pilani, RJ",North/West,Tier-1 Engineering & AI,5,4,5,5,4,92,1
+2,VIT (Vellore Institute of Technology),"Vellore, TN",South,Massive Tech Scale,5,5,4,5,4,92,1
+11,PES University,"Bengaluru, KA",South,Startup/Tech Hub Pipeline,5,4,5,4,4,89,3
+25,KIIT University,"Bhubaneswar, OD",East,Top Eastern Private University,4,5,4,5,4,87,4
+16,MIT World Peace University (MIT-WPU),"Pune, MH",West,Large Private Tech Campus,4,5,4,3,5,85,5
+3,SRM Institute of Science & Technology,"Chennai, TN",South,High Intake & Innovation,4,5,4,4,4,84,6
+5,Amrita Vishwa Vidyapeetham,"Coimbatore, TN",South,Top NIRF Private Research,5,4,4,5,3,84,6
+23,Lovely Professional University (LPU),"Phagwara, PB",North,Highest Student Scale,4,5,4,4,4,84,6
+24,Chandigarh University,"Mohali, PB",North,Rapid Growth & Placements,4,5,4,4,4,84,6
+4,Manipal Academy of Higher Education (MAHE),"Manipal, KA",South,Research & Global Reach,4,4,4,5,4,83,10
+6,Thapar Institute of Engineering & Technology (TIET),"Patiala, PB",North,Strong Engineering & Placements,4,3,5,4,4,80,11
+10,IIIT Hyderabad (PPP/Autonomous),"Hyderabad, TL",South,Premier AI/ML Research,5,2,5,5,3,80,11
+12,RV University / RVCE Group,"Bengaluru, KA",South,Strong Industry Connect,4,3,5,4,4,80,11
+17,NMIMS (Mukesh Patel / Main),"Mumbai, MH",West,Corporate & Tech Network,4,4,4,4,4,80,11
+14,Christ University,"Bengaluru, KA",South,Massive Multi-Disciplinary,3,5,4,4,4,79,15
+7,Shiv Nadar University (SNU),"Greater Noida, UP",North,Research & Interdisciplinary,5,2,4,4,4,77,16
+20,Nirma University,"Ahmedabad, GJ",West,Established Engineering & Mgmt,4,3,4,4,4,76,17
+15,Symbiosis International University (SIU),"Pune, MH",West,Strong Management + Tech Brand,3,4,4,4,4,75,18
+22,Amity University,"Noida, UP",North,Largest Private Network,3,5,3,4,4,75,18
+9,Plaksha University,"Mohali, PB",North,Modern AI-First Tech University,5,1,4,3,5,74,20
+13,MS Ramaiah University (MSRUAS),"Bengaluru, KA",South,Applied Sciences & Tech,4,4,3,3,4,73,21
+18,Somaiya Vidyavihar University,"Mumbai, MH",West,Growing AI & Innovation Hub,4,4,3,3,4,73,21
+21,Bennett University,"Greater Noida, UP",North,AI/Tech-Focused (Times Group),4,3,3,3,5,73,21
+8,Ashoka University,"Sonipat, HR",North,Liberal Arts + Data/CS,4,2,4,4,4,72,24
+19,Pandit Deendayal Energy University (PDEU),"Gandhinagar, GJ",West,"Energy, Tech & Data",3,3,4,4,4,71,25
