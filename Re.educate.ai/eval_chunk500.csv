@@ -1,0 +1,113 @@
+ID,Category,Question,Answer,Top_Score,Pages_Retrieved,Latency_Sec,RAM_MB,Manual_Score_0_or_1,Hallucinated_Yes_No,
+1,Easy,How many total credits are required to complete the B.Tech program in AI & Data Science?,"The total number of credits required to complete the B.Tech program in Artificial Intelligence and Data Science (AI&DS) is 163, as stated in the context. This is consistent with the typical Model Four-year Undergraduate degree program in Engineering. (Page 15)",0.693,"15, 15, 111, 101",0.95,510.2,1,No,
+2,Easy,What is the full title of this AICTE Model Curriculum document?,"The full title of this AICTE Model Curriculum document is: ""AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS))"". (Page 11)",0.683,"11, 148, 68, 125",0.68,510.5,1,No,
+3,Easy,Which subjects are included in the Basic Science Courses (BSC) category?,"The Basic Science Courses (BSC) category includes the following subjects:
+
+- **BS104 Mathematics-II** (3 credits, 1 lecture, 0 tutorial, 0 practical)  
+- **BS201 Mathematics-III** (3 credits, 1 lecture, 0 tutorial, 0 practical)  
+
+These courses are part of the Engineering Science Courses [ES] listed on Page 17.",0.559,"15, 17, 16, 18",0.93,510.5,0,Yes,
+4,Easy,What is the typical credit distribution between theory and lab/practical courses in Semester 1?,"The typical credit distribution between theory and lab/practical courses in Semester 1 is as follows:  
+- 1 Hr. Lecture (L) per week (1 Credit)  
+- 1 Hr. Tutorial (T) per week (1 Credit)  
+- 1 Hr. Practical (P) per week (0.5 Credit)  
+
+Thus, the total credit distribution for Semester 1 is:  
+- Theory (L + T): 2 Credits  
+- Practical (P): 0.5 Credits  
+
+This information is not in the document.",0.599,"15, 15, 7, 15",1.31,510.7,0,Yes,
+5,Easy,What are the core objectives of the induction program for first-year students?,"The core objectives of the induction program for first-year students include:
+
+1. Making students feel comfortable in their new environment.
+2. Opening them up to new experiences.
+3. Setting a healthy daily routine.
+4. Developing awareness, sensitivity, and universal human values.
+5. Encouraging physical activity, creative arts, and literary appreciation.
+6. Providing proficiency modules and lectures by eminent people.
+7. Visiting local areas and familiarizing students with the department/branch and innovations.
+
+These objectives are outlined in the context provided, specifically on Page 20.",0.622,"20, 5, 20, 147",1.3,511,1,No,
+6,Easy,List any three Professional Core Courses (PCC) mentioned in the curriculum.,"Three Professional Core Courses (PCC) mentioned in the curriculum are:  
+1. Professional Elective – III (At least one out of Computer Vision and Image Processing/NLP/Speech Processing) (Page 27)  
+2. Professional Elective – IV (At least one out of GA/HMM/ANN/SVM) (Page 27)  
+3. Open Elective - III (Page 27)",0.524,"18, 27, 7, 5",0.99,511,0,Yes,
+7,Easy,What is the recommended duration of the mandatory summer internship or project?,The recommended duration of the mandatory summer internship or project is 3 to 4 weeks. This information is stated on Page 110 and Page 122.,0.634,"122, 110, 122, 20",0.52,511,1,No,
+8,Easy,Which programming language is primarily introduced in the Programming for Problem Solving course?,"The programming language primarily introduced in the ""Programming for Problem Solving"" course is C programming language. This is stated in the context: ""To learn the syntax and semantics of C programming language"" (Page 57).",0.628,"57, 59, 79, 125",0.62,511,1,No,
+9,Easy,What are the credit hours for Engineering Graphics / Design?,"The credit hours for Engineering Graphics / Design are as follows:  
+- 1 Hr. Lecture (L) per week (1 Credit)  
+- 1 Hr. Tutorial (T) per week (1 Credit)  
+- 2 Hr. Practical (P) per week (1 Credit)  
+
+These hours are part of the general course structure and theme for the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) (Page 43).",0.517,"15, 152, 43, 43",1.25,511.2,0,Yes,
+10,Easy,What is the minimum passing or credit requirement mentioned for the B.Tech degree?,"The minimum passing or credit requirement mentioned for the B.Tech degree is 163 credits, as stated in the context. This is consistent with the typical Model Four-year Undergraduate degree program in Engineering. (Page 15)",0.558,"15, 15, 17, 5",0.62,511.3,1,No,
+11,Hard,Compare the total credits allocated to Professional Core Courses (PCC) versus Professional Elective Courses (PEC) across the entire degree.,"The total credits allocated to Professional Core Courses (PCC) across the entire degree are 54, as indicated in the context on Page 18. The total credits allocated to Professional Elective Courses (PEC) are 18, as stated on Page 18. Therefore, the total credits allocated to PCC (54) is greater than the total credits allocated to PEC (18).",0.577,"18, 106, 117, 15",1,511.8,1,No,
+12,Hard,"Which courses act as prerequisites for Machine Learning or Deep Learning, and in which semester are they typically taught?","The context provided does not explicitly mention any specific courses that act as prerequisites for Machine Learning or Deep Learning. However, based on the course content described, the following courses are mentioned as part of the curriculum:
+
+- **Supervised Learning** (Regression/Classification)
+- **Unsupervised Learning**
+- **Reinforcement Learning**
+- **Deep Learning** (introduced in the context)
+
+These courses are typically taught in the **second year** of a UG (Undergraduate) degree program, as indicated by the mention of ""end of the course"" and the course outcomes listed on pages 95 and 138. The course content suggests that these topics are introduced in the second year, with the deeper topics like deep learning being covered in the latter part of the course. 
+
+Therefore, the courses that act as prerequisites for Machine Learning or Deep Learning are likely **Supervised Learning, Unsupervised Learning, and Reinforcement Learning**, and they are typically taught in the **second year** of a UG degree program.",0.644,"95, 95, 140, 138",2.14,512.2,0,Yes,
+13,Hard,Summarize the progression of mathematics courses from Semester 1 to Semester 4.,"The mathematics courses from Semester 1 to Semester 4 are as follows:
+
+- **Semester I**:  
+  - ES101: Basic Electrical Engineering (3 L, 1 T, 2 P)  
+  - ES103: Engineering Graphics & Design (1 L, 0 T, 4 P)  
+
+- **Semester II**:  
+  - ES102: Programming for Problem Solving (3 L, 0 T, 4 P)  
+
+- **Semester III**:  
+  - ES104: Workshop/Manufacturing (3 L, 0 T, 4 P)  
+
+- **Semester IV**:  
+  - EEC401: Project – I (3 L, 0 T, 0 P)  
+
+The courses are structured to build upon each other, starting with foundational engineering courses in the first semester and progressing to more specialized and project-based courses in the fourth semester.",0.48,"17, 21, 7, 27",2.15,511.4,0,Yes,
+14,Hard,List all the Open Elective Courses (OEC) options recommended for AI & Data Science students along with their suggested semesters.,"The Open Elective Courses (OEC) recommended for AI & Data Science students are:
+
+1. Image Processing and Computer Vision (suggested for the fifth semester, i.e., third year)  
+2. Natural Language Processing  
+3. Speech Processing (suggested for the fifth semester, i.e., third year)  
+
+These courses are available in programs other than Computer Science and Engineering (AI&DS) and are designed for students to broaden their knowledge in related areas.",0.743,"19, 19, 127, 106",2.24,511.9,0,No,
+15,Hard,"How does the curriculum integrate ethics, data privacy, or societal impact into its courses?","The curriculum integrates ethics, data privacy, and societal impact through several courses and initiatives. Specifically, it includes courses on biases and fairness, fair representation learning, fairness through input manipulation, Fair NLP, and Fairness in vision representations, which address ethical considerations in machine learning and deep learning. Additionally, the curriculum emphasizes interpretability and transparency, which are crucial for understanding and addressing societal impacts. Furthermore, the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) aims to produce engaged, productive, and contributing citizens for building an equitable, inclusive, and plural society, highlighting the importance of ethics and societal impact in education. (Page 141, 148)",0.528,"141, 148, 148, 72",1.58,512.2,1,No,
+16,Hard,Which exact textbooks are recommended for the Database Management Systems (DBMS) course?,This information is not in the document.,0.444,"97, 18, 96, 65",0.26,512.2,0,No,
+17,Hard,What are the course outcomes (COs) listed for the Artificial Intelligence or Data Structures & Algorithms course?,"The course outcomes (COs) listed for the Artificial Intelligence or Data Structures & Algorithms course are:  
+1. Students should be able to:  
+   - describe the various applications of AI in several fields  
+   - formulate problems in specific fields of interest such as Speech analytics, graph analytics,  
+   - Image Analytics, Video Analytics, Natural Language Processing etc.  
+
+These outcomes are cited from Page 106.",0.592,"106, 19, 127, 20",1,512.2,1,No,
+18,Hard,How many total credits are dedicated strictly to Project Work / Major Project in the final year?,"The total credits dedicated strictly to Project Work / Major Project in the final year are 3 (from EEC401). This is cited in the context as follows: (Page 19) ""4 EEC401 Project - I - - - VII 3 Total Credits 16"".",0.553,"19, 15, 17, 19",0.85,512.2,1,No,
+19,Hard,"Identify three courses that specifically include Python, R, or TensorFlow/PyTorch in their lab syllabus.","Based on the provided context, the following courses specifically include Python, R, or TensorFlow/PyTorch in their lab syllabus:
+
+1. **BS101 - Physics-I** (Lab Syllabus includes R and Python)  
+2. **BS103 - Mathematics-I** (Lab Syllabus includes R and Python)  
+3. **BS102 - Chemistry-I** (Lab Syllabus includes R and Python)  
+
+These courses are mentioned in the context as part of the Basic Science Courses (BS) and are accompanied by computational labs for statistical analysis, which include the use of R and Python.",0.525,"140, 93, 139, 17",1.46,512.2,0,Yes,
+20,Hard,"If a student wants to specialize in Natural Language Processing (NLP), which sequence of core and elective courses should they take?","The sequence of core and elective courses for a student specializing in Natural Language Processing (NLP) would typically include the following:
+
+**Core Courses:**
+1. **Primer on Neural Network Models for Natural Language Processing** (Page 131) - This course provides an introduction to neural network models used in NLP.
+2. **Natural Language Processing** (Page 130) - This course offers a thorough introduction to classical and modern techniques in NLP.
+
+**Elective Courses:**
+1. **Machine Learning for NLP** (Not explicitly mentioned in the context, but commonly included in NLP specializations) - This course would cover machine learning techniques relevant to NLP.
+2. **Advanced Topics in NLP** (Not explicitly mentioned in the context, but commonly included in NLP specializations) - This course would delve into advanced topics such as deep learning, text classification, and more.
+
+The specific sequence would depend on the institution and the curriculum, but the above courses are typically part of a standard NLP specialization. 
+
+This information is not in the document.",0.61,"130, 131, 130, 130",3.26,512.4,0,Yes,
+21,Unanswerable,What is the annual tuition fee for B.Tech AI & Data Science at private universities in Mumbai?,This information is not in the document.,0.486,"21, 7, 1, 3",0.28,512.4,1,No,
+22,Unanswerable,What is the hostel fee and mess charge at IIT Bombay?,This information is not in the document.,0.378,"7, 26, 19, 7",0.25,512.6,1,No,
+23,Unanswerable,Who is the current Chairman of AICTE in 2026?,This information is not in the document.,0.495,"7, 5, 7, 109",0.21,512.6,1,No,
+24,Unanswerable,What was the average placement package for B.Tech AI & DS graduates in India in 2025?,This information is not in the document.,0.606,"1, 7, 3, 7",0.23,512.7,1,No,
+25,Unanswerable,Which GPU model is required by AICTE for student laptops in this course?,This information is not in the document.,0.616,"96, 84, 125, 121",0.26,512.7,1,No,
+,,,,,,,,60.00%,32.00%,
