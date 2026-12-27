@@ -136,6 +136,51 @@ Increasing retrieved context from **`K=4` to `K=6`** on the same index slightly 
 3. **Course-Category & Lab Hallucinations (Easy Q6, Hard Q13, Q19, Q20):** Under sparse retrieval, the model substituted electives for core courses or invented Python/R labs for basic sciences.
    * *Fix:* Add **Hybrid Search (BM25 + FAISS)** so exact course codes (`BS104`, `EEC401`) retrieve reliably.
 
+## Quick Start & Execution Commands (Run in Under 10 Minutes)
+
+### 1. Navigate to the Project Folder
+Open PowerShell (or VS Code terminal) and move into the project directory:
+```powershell
+cd "re.educate.ai"
+ls
+```
+
+### 2. Install Python Dependencies
+```powershell
+pip install -r requirements.txt
+```
+
+### 3. Pull the Local LLM via Ollama
+Make sure [Ollama](https://ollama.com/) is installed and running locally, then pull the model:
+```powershell
+ollama pull qwen3:1.7b
+```
+
+### 4. Build the Local Vector Index (Part A)
+Ensure `aicte_curriculum.pdf` is in the project folder, then run:
+```powershell
+python ingest.py
+```
+This parses the PDF, creates chunks, embeds them with `all-MiniLM-L6-v2`, and saves `index.faiss` and `chunks.pkl` locally.
+
+### 5. Run the Local RAG Assistant (Part A)
+```powershell
+python app.py
+```
+Ask any question about the curriculum. Every response includes the grounded answer and the exact source page numbers—or a clean refusal if the information is not in the document.
+
+### 6. Run the 25-Question Evaluation (Part B)
+```powershell
+python eval.py
+```
+
+### 7. Anaconda Fallback (Windows)
+If `python` does not point to your Anaconda environment, replace `python` in the commands above with:
+```powershell
+C:/Users/omkar/anaconda3/python.exe ingest.py
+C:/Users/omkar/anaconda3/python.exe app.py
+C:/Users/omkar/anaconda3/python.exe eval.py
+```
 ---
 
 ## Part C: 25 Private Indian Universities Scoring
